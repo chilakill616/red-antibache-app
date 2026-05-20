@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Red AntiBache",
+    "slug": "red-antibache-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5E1B26"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.redantibache.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Red AntiBache necesita la cámara para capturar evidencia fotográfica del bache en el momento del reporte.",
+        "NSLocationWhenInUseUsageDescription": "Red AntiBache usa tu ubicación para ubicar el bache en el mapa al reportarlo."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5E1B26"
+      },
+      "package": "com.redantibache.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Red AntiBache necesita la cámara para capturar evidencia fotográfica del bache."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Red AntiBache usa tu ubicación para ubicar el bache en el mapa."
+        }
+      ]
+    ]
+  }
+}
