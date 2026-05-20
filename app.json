@@ -2,7 +2,7 @@
   "expo": {
     "name": "Red AntiBache",
     "slug": "red-antibache-app",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -28,7 +28,11 @@
       "permissions": [
         "CAMERA",
         "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION"
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "plugins": [
@@ -44,6 +48,11 @@
           "locationWhenInUsePermission": "Red AntiBache usa tu ubicación para ubicar el bache en el mapa."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "03afc167-1b11-4cb6-b877-83afe0cd5835"
+      }
+    }
   }
 }
