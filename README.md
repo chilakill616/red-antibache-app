@@ -34,3 +34,4 @@ src/
   features/      # pantallas por rol
   navigation/    # stacks y tipos de rutas
 ```
+"# red-antibache-app" 
